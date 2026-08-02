@@ -1,0 +1,11 @@
+../Core/Src/nrf24L01.c:17:13:NRF24_CheckSpiStatus	2
+../Core/Src/nrf24L01.c:57:13:NRF24_CSN_Low	1
+../Core/Src/nrf24L01.c:58:13:NRF24_CSN_High	1
+../Core/Src/nrf24L01.c:59:13:NRF24_CE_Low	1
+../Core/Src/nrf24L01.c:60:13:NRF24_CE_High	1
+../Core/Src/nrf24L01.c:62:16:NRF24_WriteReg	1
+../Core/Src/nrf24L01.c:78:16:NRF24_ReadReg	1
+../Core/Src/nrf24L01.c:95:13:NRF24_WriteRegMulti	1
+../Core/Src/nrf24L01.c:108:13:NRF24_SendCmd	1
+../Core/Src/nrf24L01.c:120:6:NRF24_Init	1
+../Core/Src/nrf24L01.c:152:9:NRF24_Transmit	6
